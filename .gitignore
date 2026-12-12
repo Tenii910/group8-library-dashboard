@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Survey data must never be pushed to GitHub
+*.csv
